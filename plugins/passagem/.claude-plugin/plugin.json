@@ -1,0 +1,12 @@
+{
+  "name": "passagem",
+  "version": "0.1.0",
+  "description": "Passagem de plantão para o Claude Code: /passagem gera um arquivo de handoff antes de limpar o contexto e /retomar continua dele numa sessão nova, sem repetir o que já deu errado.",
+  "author": {
+    "name": "diegors-prog"
+  },
+  "homepage": "https://github.com/diegors-prog/claude-kit",
+  "repository": "https://github.com/diegors-prog/claude-kit",
+  "license": "MIT",
+  "keywords": ["handoff", "passagem", "contexto", "tokens", "clear", "compact"]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "claude-kit",
+  "owner": {
+    "name": "diegors-prog"
+  },
+  "metadata": {
+    "description": "Plugins para o Claude Code em português, prontos para instalar."
+  },
+  "plugins": [
+    {
+      "name": "passagem",
+      "source": "./plugins/passagem",
+      "description": "Passagem de plantão: /passagem gera um arquivo de handoff antes de limpar o contexto e /retomar continua dele numa sessão nova, sem repetir o que já deu errado."
+    }
+  ]
+}
